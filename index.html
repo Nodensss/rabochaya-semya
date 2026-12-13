@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101514">
+<title>Рабочая семья. Пультовая</title>
+<meta name="description" content="История одной смены: пульт, чай и кот в каске. Пультовая ТЭЦ-4, с 7:00 до 19:00.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23151a1c'/%3E%3Crect x='7' y='7' width='18' height='5' fill='%23eaa33c'/%3E%3Crect x='7' y='15' width='12' height='5' fill='%23f4efe4'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./assets/layers/s1-scene.webp">
+<link rel="preload" as="image" href="./assets/layers/s1-mid.webp">
+<link rel="preload" as="image" href="./assets/layers/s1-near.webp">
+<link rel="stylesheet" href="./assets/fonts/fonts.css">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="stage-loader">
+    <span class="loader-mark" aria-hidden="true"></span>
+    <span class="loader-text">Готовим смену</span>
+  </div>
+
+  <main class="stage" id="stage">
+    <div class="frame" id="frame">
+      <div class="scene" data-scene="s1" id="scene-s1">
+        <div class="plate plate-scene"><img src="./assets/layers/s1-scene.webp" alt="Пультовая: рабочие столы с мониторами, окна, кулер" width="3840" height="2160"></div>
+        <div class="plate plate-mid"><img src="./assets/layers/s1-mid.webp" alt="Четверо сотрудников в спецовках и касках" width="3840" height="2160"></div>
+        <div class="plate plate-near"><img src="./assets/layers/s1-near.webp" alt="Старший смены в кресле, начсмены у журнала и кот в каске" width="3840" height="2160"></div>
+      </div>
+
+      <div class="scene" data-scene="s2" id="scene-s2">
+        <div class="plate plate-scene"><img src="./assets/layers/s2-scene.webp" alt="Рабочий стол с четырьмя мониторами и шкафы у стены" width="3840" height="2160" loading="lazy"></div>
+        <div class="plate plate-mid"><img src="./assets/layers/s2-mid.webp" alt="Сотрудники с блокнотом, кружкой и журналом" width="3840" height="2160" loading="lazy"></div>
+        <div class="plate plate-near"><img src="./assets/layers/s2-near.webp" alt="Молодой сотрудник в кресле, начсмены и связист с рацией" width="3840" height="2160" loading="lazy"></div>
+      </div>
+
+      <div class="scene" data-scene="s3" id="scene-s3">
+        <div class="plate plate-scene"><img src="./assets/layers/s3-scene.webp" alt="Кабинет с письменным столом, телефонами и шкафами" width="3840" height="2160" loading="lazy"></div>
+        <div class="plate plate-mid"><img src="./assets/layers/s3-mid.webp" alt="Трое сотрудников сидят на краю стола" width="3840" height="2160" loading="lazy"></div>
+        <div class="plate plate-near"><img src="./assets/layers/s3-near.webp" alt="Четверо сотрудников стоят у стола: от связиста до начсмены с чертежом" width="3840" height="2160" loading="lazy"></div>
+      </div>
+    </div>
+
+    <section class="beat beat-cover" data-beat="cover">
+      <h1 class="cover-title"><span>Рабочая</span> <span>семья</span></h1>
+    </section>
+
+    <div class="chapter-scrim" aria-hidden="true"></div>
+    <section class="beat beat-one" data-beat="one">
+      <h2>С семи утра мы на пульте</h2>
+      <p>Пульт, чай и кот в каске. Батя у мониторов, Юля с журналом, Слава с кружкой. Обход заканчивается записью в журнале.</p>
+    </section>
+
+    <section class="beat beat-two" data-beat="two">
+      <h2>Смена принята без замечаний</h2>
+      <p>Четыре экрана, две кружки и один кот. Пока схема ровная, Лёва дремлет в кресле, Аня и Сима делят последний пирог.</p>
+    </section>
+
+    <section class="beat beat-three" data-beat="three">
+      <div class="journal-card">
+        <h2>Журнал помнит больше нас</h2>
+        <ul class="journal-mini">
+          <li><time>07:10</time><span>Приняли смену. Схема ровная.</span></li>
+          <li><time>09:40</time><span>Слава поменял прокладку на третьей линии.</span></li>
+          <li><time>12:20</time><span>Обед. Тимка занял стул.</span></li>
+          <li><time>15:30</time><span>Обход. Батя слушает второй насос.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="finale-scrim" aria-hidden="true"></div>
+    <section class="beat beat-finale" data-beat="finale">
+      <h2>Домой уходим вместе</h2>
+      <p>Внизу ждёт машина, наверху мигает один датчик. Кто-то вернётся, остальные поедут спать. Завтра в семь всё повторится.</p>
+      <p class="finale-cast">Лёва, Юля, Слава, Батя, Аня, Сима, котик Тимка и София.</p>
+      <div class="finale-actions">
+        <button type="button" class="btn btn-solid" data-dialog="journal">Журнал смены</button>
+        <button type="button" class="btn btn-ghost" data-dialog="shift">Смена сегодня</button>
+      </div>
+      <p class="finale-meta">ТЭЦ-4, пультовая. Смена с 7:00 до 19:00.</p>
+    </section>
+
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#top" data-scroll-top>Пультовая</a>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-quiet" data-dialog="shift">Смена сегодня</button>
+        <button type="button" class="btn btn-quiet" data-dialog="journal">Журнал смены</button>
+      </div>
+    </header>
+
+    <div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+  </main>
+
+  <div class="scroll-track" id="scroll-track" aria-hidden="true"></div>
+
+  <dialog id="journal" class="sheet" aria-labelledby="journal-title">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <p class="sheet-kicker">Пультовая</p>
+        <h3 id="journal-title">Журнал смены</h3>
+      </div>
+      <p class="sheet-lead">Записи за сегодня. Коротко, как привыкли.</p>
+      <ul class="journal-full">
+        <li><time>07:10</time><span>Приняли смену. Схема ровная, замечаний нет.</span></li>
+        <li><time>08:25</time><span>Чайник включён, кружки на месте.</span></li>
+        <li><time>09:40</time><span>Слава поменял прокладку на третьей линии. Держит.</span></li>
+        <li><time>11:05</time><span>Звонили из цеха, спрашивали про давление. Ответили.</span></li>
+        <li><time>12:20</time><span>Обед. Тимка занял стул, София доела пирог.</span></li>
+        <li><time>15:30</time><span>Обход. Батя слушает второй насос до вечера.</span></li>
+        <li><time>18:40</time><span>Аня передала смену. Замечаний нет, чай допит.</span></li>
+      </ul>
+      <button type="button" class="btn btn-solid sheet-close" data-close>Закрыть</button>
+    </div>
+  </dialog>
+
+  <dialog id="shift" class="sheet" aria-labelledby="shift-title">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <p class="sheet-kicker">ТЭЦ-4, третий этаж</p>
+        <h3 id="shift-title">Смена сегодня</h3>
+      </div>
+      <p class="sheet-lead">Мы здесь с 7:00 до 19:00. Если что-то мигает, сначала звоните, потом паникуйте.</p>
+      <dl class="shift-list">
+        <div><dt>На пульте</dt><dd>Батя, Юля, Слава, Аня, Сима</dd></div>
+        <div><dt>На связи</dt><dd>Лёва</dd></div>
+        <div><dt>На подоконнике</dt><dd>котик Тимка</dd></div>
+        <div><dt>В гостях</dt><dd>София</dd></div>
+        <div><dt>Обход</dt><dd>7:30 и 15:30</dd></div>
+        <div><dt>Связь</dt><dd>внутренний 214</dd></div>
+        <div><dt>Чай</dt><dd>заварен, кружки чистые</dd></div>
+      </dl>
+      <button type="button" class="btn btn-solid sheet-close" data-close>Закрыть</button>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
